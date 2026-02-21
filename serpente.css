@@ -1,0 +1,114 @@
+body{
+    display: flex;
+    margin: 0;
+}
+.containermaior{
+    position: absolute;
+    isolation: isolate;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    background-color: rgb(14, 189, 160);
+}
+.positionbubble{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    isolation: isolate;
+}
+.bubblevertical{
+    position: absolute;
+    background: linear-gradient(rgb(255, 94, 0), rgb(189, 18, 121), rgb(200, 23, 170));
+    mask-image: radial-gradient(ellipse at center, rgb(255, 253, 253) 60%, transparent 70%);
+    width: 20vw;
+    height: 100vh;
+    border-radius: 220px 220px 200px 200px;
+    box-sizing: border-box;
+    mix-blend-mode: multiply;
+    opacity: 1;
+    animation: pulsacao 10s infinite;
+}
+
+.bubblehorizontal{
+    position: absolute;
+    background: linear-gradient(rgb(255, 94, 0), rgb(189, 18, 121), rgb(200, 23, 170));
+    mask-image: radial-gradient(ellipse at center, rgb(255, 253, 253) 60%, transparent 70%);
+    width: 100vw;
+    height: 30vh;
+    border-radius: 220px 220px 200px 200px;
+    box-sizing: border-box;
+    mix-blend-mode: multiply;
+    opacity: 1;
+    animation: pulsacao 10s infinite;
+}
+@keyframes pulsacao {
+    0% {transform: scale(1);}
+    50% {transform: scale(2);}
+    100% {transform: scale(1);}
+}
+.cabecas{
+    isolation: isolate;
+}
+.cabeca1{
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(255, 64, 0);
+    border-radius: 40px;
+    mix-blend-mode: multiply;
+    opacity: 1;
+    animation: pulsacao 6s infinite;
+}
+.cabeca2{
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(224, 17, 90);
+    border-radius: 40px;
+    mix-blend-mode: multiply;
+    opacity: 1;
+    animation: pulsacao 6s infinite;
+}
+.cabeca3{
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(196, 50, 17);
+    border-radius: 40px;
+    mix-blend-mode: multiply;
+    opacity: 1;
+    animation: pulsacao 6s infinite;
+}
+.cabeca4{
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background-color: rgba(203, 15, 168, 0.8);
+    border-radius: 40px;
+    mix-blend-mode: multiply;
+    opacity: 1;
+    animation: pulsacao 6s infinite;
+}
+.titlebox{
+    position: fixed;
+    display: flex;
+    width:40vw;
+    height: 25vh;
+    z-index: 1;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    background-color: aqua;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    color: rgb(200, 16, 175);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 70px;
+    font-weight: 600;
+}
